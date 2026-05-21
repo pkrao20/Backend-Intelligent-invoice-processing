@@ -1,0 +1,15 @@
+INVOICE
+
+Vendor: TechSupply Co.
+Invoice Number: INV-2026-TEST
+Invoice Date: 2026-01-10
+PO Reference: PO-1001
+
+Items:
+  - Laptop Stand x2 @ $45.00 each
+  - USB Hub x5 @ $25.00 each
+
+Subtotal: $215.00
+Tax: $17.50
+Total Amount: $12500.00
+Currency: USD
